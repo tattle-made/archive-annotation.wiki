@@ -13,3 +13,6 @@ While importing an EAD to Anno-Milli, it first checks for the subjects inside th
 If an annotation contains a new entry of a subject (that is not already present in our DB), on its approval, the subject will be added to the Subjects library (stored in the DB) with the source "mlk" that stands for "Milli-Local-Knowledge".
 
 **Note:** Earlier, the source for the new approved subjects used to be "local", which has now been changed to "mlk".
+
+## Search and Browse all the Subjects in Anno-Milli
+We have created a route `/search-subjects` that allows any user to search for a keyword and browse through the search results for all subjects. 
